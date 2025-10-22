@@ -1,0 +1,175 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+  }
+  
+  /* 🌿 Hero Section */
+  .hero {
+    background: linear-gradient(
+        rgba(84, 120, 240, 0.4),
+        rgba(8, 167, 92, 0.4)
+      ),
+      url('./images/food.jpg') center/cover no-repeat;
+    height: 90vh;
+  }
+  .hero h1 {
+    animation: fadeInDown 1.2s ease;
+  }
+  .hero p {
+    animation: fadeInUp 1.4s ease;
+  }
+  @keyframes fadeInDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  @keyframes fadeInUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  
+  /* 🌾 Mission Section */
+  .mission img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* ✨ Slogan Section */
+  .slogan {
+    background: linear-gradient(
+        rgba(8, 167, 92, 0.6),
+        rgba(23, 148, 23, 0.6)
+      ),
+      url('./images/slogan\ 11.jpg') center/cover no-repeat;
+  }
+  
+  /* Buttons */
+  .btn:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+  }
+  
+
+  /* Farmers Page */
+.hero-farmers {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url('./images/background.jpg') center/cover no-repeat;
+    height: 70vh;
+  }
+  
+  .card {
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card img {
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+  
+  /* Businesses Page */
+.hero-business {
+    background: linear-gradient(to right, #43a047, #66bb6a);
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .business-boxes .box {
+    transition: all 0.3s ease;
+  }
+  .business-boxes .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cta-business {
+    background-color: #f0fff4;
+  }
+  
+  /* Experts Page */
+.hero-experts {
+    background: linear-gradient(to right, #2e7d32, #43a047);
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .expert-boxes .box {
+    transition: all 0.3s ease;
+  }
+  .expert-boxes .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cta-experts {
+    background-color: #f0fff4;
+  }
+
+  
+/* Training Page */
+.hero-training {
+    background: linear-gradient(to right, #388e3c, #66bb6a);
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .training-boxes .box {
+    transition: all 0.3s ease;
+  }
+  .training-boxes .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .programs .card {
+    transition: transform 0.3s ease;
+  }
+  .programs .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .cta-training {
+    background-color: #f0fff4;
+  }
+  
+  /* Join Page */
+.hero-join {
+    background: linear-gradient(to right, #2e7d32, #66bb6a);
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .join-form input, 
+  .join-form select, 
+  .join-form textarea {
+    border: 1px solid #a5d6a7;
+    border-radius: 8px;
+  }
+  
+  .join-form input:focus,
+  .join-form select:focus,
+  .join-form textarea:focus {
+    border-color: #43a047;
+    box-shadow: 0 0 5px rgba(67, 160, 71, 0.5);
+  }
+  
+  .join-form button:hover {
+    background-color: #388e3c;
+    transition: 0.3s ease;
+  }
+  

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodLink | Join</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🌿 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🌿 FoodLink</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="farmers.html">Farmers</a></li>
+          <li class="nav-item"><a class="nav-link" href="businesses.html">Businesses</a></li>
+          <li class="nav-item"><a class="nav-link" href="experts.html">Experts</a></li>
+          <li class="nav-item"><a class="nav-link" href="training.html">Training</a></li>
+          <li class="nav-item"><a class="nav-link active" href="join.html">Join</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🌱 Hero Section -->
+  <section class="hero-join d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="fw-bold display-5">Join FoodLink Today</h1>
+      <p class="lead mb-4">Be part of a community that supports healthy food, strong businesses, and a better future.</p>
+    </div>
+  </section>
+
+  <!-- 💬 Description -->
+  <section class="intro py-5 text-center">
+    <div class="container">
+      <h2 class="text-success fw-bold mb-3">Why Join FoodLink?</h2>
+      <p class="lead text-muted">
+        FoodLink connects farmers, food businesses, and experts to build a sustainable food system based on trust and quality.  
+        By joining, you gain access to shared knowledge, expert advice, and collaboration that drives real community change.
+      </p>
+    </div>
+  </section>
+
+  <!-- 📝 Join Form -->
+  <section class="join-form py-5 bg-light">
+    <div class="container">
+      <h2 class="text-success fw-bold text-center mb-5">Join Our Community</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="joinForm" class="p-4 bg-white rounded-3 shadow-sm">
+            
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold text-success">Full Name *</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+            </div>
+            
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold text-success">Email Address *</label>
+              <input type="email" class="form-control" id="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="phone" class="form-label fw-semibold text-success">Phone Number (optional)</label>
+              <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+            </div>
+
+            <div class="mb-3">
+              <label for="role" class="form-label fw-semibold text-success">Join As *</label>
+              <select id="role" class="form-select" required>
+                <option value="">Select your role</option>
+                <option value="Farmer">Farmer</option>
+                <option value="Business">Business</option>
+                <option value="Expert">Expert</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label fw-semibold text-success">Message or Goal *</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Tell us why you want to join..." required></textarea>
+            </div>
+
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success fw-semibold py-2">Submit</button>
+            </div>
+
+            <!-- Success Message -->
+            <p id="successMessage" class="text-center text-success fw-semibold mt-3" style="display: none;">
+              ✅ Thank you for joining FoodLink! We’ll contact you soon.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌿 Footer -->
+  <footer class="bg-success text-white text-center py-3">
+    <p class="mb-0">© 2025 FoodLink | All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS + Custom Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="join.js"></script>
+</body>
+</html>
